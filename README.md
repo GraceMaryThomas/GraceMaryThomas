@@ -47,17 +47,11 @@ Git, GitHub, VS Code
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=your-username\&show_icons=true\&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username\&layout=compact)
-
 ---
 
 ## 📫 Contact
 
-* Email: [your-email@example.com](mailto:your-email@example.com)
+* Email: gracemarythomas30@gmail.com
 * LinkedIn: your-linkedin-profile
 
 ---
